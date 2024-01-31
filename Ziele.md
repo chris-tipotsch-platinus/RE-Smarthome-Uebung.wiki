@@ -6,6 +6,7 @@ Das Anforderungsmanagement ist ein Prozess im Bereich des Projektmanagement, des
 
 ## KPIs - Kennzahlen zu Anforderungsmanagement 
 
+Die Spezifikation der Kennzahleb erfolgt in Form von [Kennzahlen-Steckbriefen](https://fachglossar.platinus.at/docs/Glossar/K-Glossar/Kennzahlen-Steckbrief/). 
 
 ## Quick Links:
 
