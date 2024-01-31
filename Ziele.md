@@ -4,9 +4,11 @@ Das Anforderungsmanagement ist ein Prozess im Bereich des Projektmanagement, des
 
 Die Ziele des Anforderungsmanagements sind (vielfältig und umfassen unter anderem): 
 ## 1.eine hohe Transparenz über Anforderungen zu schaffen 
-1. Verständlichkeit - Missverständnisse über Inhalt und Ausprägungen vermeiden. Klare Definition der Anforderungen für die für die Beteiligen (Anforderer, Planer und Implementierer und Betreiber): Ein zentrales Ziel ist es, die Anforderungen an ein Produkt, Prozess oder System so präzise und verständlich wie möglich zu formulieren. Dadurch wird sichergestellt, dass alle Projektbeteiligten ein einheitliches Verständnis darüber haben, was entwickelt werden soll. 
+1. **Verständlichkeit** - Missverständnisse über Inhalt und Ausprägungen vermeiden. Klare Definition der Anforderungen für die für die Beteiligen (Anforderer, Planer und Implementierer und Betreiber): Ein zentrales Ziel ist es, die Anforderungen an ein Produkt, Prozess oder System so präzise und verständlich wie möglich zu formulieren. Dadurch wird sichergestellt, dass alle Projektbeteiligten ein einheitliches Verständnis darüber haben, was entwickelt werden soll. 
 eine Anforderung vom Start bis zum Ende zu begleiten und die Zieleinhaltung transparent zu validieren. Anforderungen mit Stakeholdern zu erfassen, dokumentieren und abstimmen um diese effizient abzuarbeiten. Messbar durch Einführung von Stakeholder Analysen, Stakeholder Register, sowie die Nutzung von Labels um Stakeholder zu deklarieren
-2. Vollständigkeit - Missverständnisse über Umfang / Menge vermeiden. 
+2. **Vollständigkeit** - Missverständnisse über Umfang / Menge vermeiden. ein Stress durch fehlende Anforderungen.
+3. **Richtigkeit** - Gemeinsames Verständnis über Inhalte und Detaillierungsgrade.
+4. **Konsistenz** - geleiche Form, Ingalte bei Anforderung für eine effiziente Verwaltung. 
 
 
 ## 2. eine hohe Transparenz über Praktiken zu schaffen um Missverständnisse über Methodik sicherzustellen.
