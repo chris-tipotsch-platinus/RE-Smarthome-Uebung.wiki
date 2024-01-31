@@ -7,7 +7,8 @@ Die Ziele des Anforderungsmanagements sind (vielfältig und umfassen unter ander
 1. **eine Anforderung vom Start bis zum Ende** zu begleiten und die Zieleinhaltung transparent zu validieren.
 
 
-3. **eine einheitliche Arbeitsweise innherhalb der Teams zu schaffen.**
+3. **eine hohe Transparenz über Pratiken zu schaffen** 
+  eine einheitliche Arbeitsweise innherhalb der Teams zu schaffen.**
 Messbar durch neu eingeführte Vorlagen von Tickets und Dokumentationen
 
 4. **ein einheitliches Verständnis von Begriffen und Prozessen zu schaffen**
