@@ -1,0 +1,1 @@
+Managementsysteme-Dokumente beschreiben das relevanten Wissen in Form von Wissenslandkarten, Darin enthalten sind u.a. Dokumente, Vorlagen. Muster und Verweise auf weitere Unterlagen.
