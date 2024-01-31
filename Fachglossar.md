@@ -29,4 +29,4 @@ Dieses Bereich dient dazu, um die wesentlichen Fachbegriffe zur Fachdisziplin An
 16. Was ist ein [[Use-Case]]?
 17. Welche [[Interessensvertretungen]] gibt es ?
 18. Was ist ein [[UML Klassendiagramm]]?
-19. Was bedeutet [[BMPN]]?
+19. Was bedeutet [[BPMN]]?
