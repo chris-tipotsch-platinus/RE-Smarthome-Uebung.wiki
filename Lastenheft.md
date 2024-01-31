@@ -1,0 +1,1 @@
+Sammlung aller Anforderungen inklusiver Zielsetzung und Abnahmekriterien. 
