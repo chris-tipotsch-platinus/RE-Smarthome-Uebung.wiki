@@ -1,0 +1,1 @@
+Strukturierte und vollständige Beschreibung der Anforderung.
