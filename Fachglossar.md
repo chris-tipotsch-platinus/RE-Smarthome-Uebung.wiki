@@ -6,3 +6,4 @@ Inhalte
 * Was ist [[Anforderungsmanagement]]?
 * Welche [[Typen von Anforderungen]] gibt es?
 * Was ist ein [[Glossar]]?
+* Was ist ein [[Stakeholder]]?
