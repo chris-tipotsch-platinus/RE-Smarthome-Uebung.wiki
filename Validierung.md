@@ -1,0 +1,1 @@
+Die Validierung von Anforderungen umfasst die die Prüfung auf Vollständigkeit, Verständlichkeit, Plausibilität, Überprüfbarkeit und Umsetzbarkeit von Anforderungen. Sie wird vor der Freigabe zur Umsetzung der Anforderung durchgeführt.
