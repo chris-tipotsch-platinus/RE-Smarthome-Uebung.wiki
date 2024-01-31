@@ -1,0 +1,1 @@
+Sammlung aller Pflichten, Anforderungen und Leistungen, die zur Umsetzung des Lastenheftes erforderlich sind. 
