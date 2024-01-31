@@ -1,0 +1,3 @@
+Siehe = https://fachglossar.platinus.at/docs/Glossar/A-Glossar/Anforderungen/
+
+**Anforderungen sind Aussagen über zu erfüllende Eigenschaften oder zu erbringende Leistungen eines Systems (bzw. Produkts), eines Prozesses oder der am Prozess beteiligten Menschen. Typischerweise umfassen sie Informationen darüber, warum ein System entworfen wird, was dieses System leisten soll und welche Einschränkungen dabei einzuhalten sind.**
