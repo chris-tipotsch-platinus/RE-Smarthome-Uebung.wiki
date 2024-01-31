@@ -1,0 +1,1 @@
+Typische Produkte des Anforderungsmanagements sind u.a. das Glossar und definierte Anforderungen als Entscheidungsgrundlage für das Management.
