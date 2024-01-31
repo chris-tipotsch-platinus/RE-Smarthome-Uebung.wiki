@@ -7,3 +7,4 @@ Inhalte
 * Welche [[Typen von Anforderungen]] gibt es?
 * Was ist ein [[Glossar]]?
 * Was ist ein [[Stakeholder]]?
+* Was bedeutet [[Tracability]]?
