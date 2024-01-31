@@ -1,0 +1,1 @@
+Personen/Organisationen/Gruppen, die an einer Anforderung direkt oder indirekt beteiligt sind. Diese sind im Zuge der Umsetzung der Anforderung zu identifizieren, klassifizieren und informieren.  
