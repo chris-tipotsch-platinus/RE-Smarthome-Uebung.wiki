@@ -13,3 +13,4 @@ Inhalte
 1. Was ist die [[Validierung]] von Anforderungen?
 1. Was sind die [[Arbeitsprodukte]] des Anforderungsmanagements?
 1. Was ist ein [[Anforderer]]?
+1. Was ist ein [[IRAB]]?
