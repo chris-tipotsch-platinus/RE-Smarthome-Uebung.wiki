@@ -4,7 +4,7 @@ Das Anforderungsmanagement ist ein Prozess im Bereich des Projektmanagement, des
 
 Die Ziele des Anforderungsmanagements sind (vielfältig und umfassen unter anderem): 
 ## 1.eine hohe Transparenz über Anforderungen zu schaffen 
-1. Verständlichkeit - Missverständnisse über Inhalt und Ausprägungen vermeiden. Klare Definition der Anforderungen: Ein zentrales Ziel ist es, die Anforderungen an ein Produkt, Prozess oder System so präzise und verständlich wie möglich zu formulieren. Dadurch wird sichergestellt, dass alle Projektbeteiligten ein einheitliches Verständnis darüber haben, was entwickelt werden soll. 
+1. Verständlichkeit - Missverständnisse über Inhalt und Ausprägungen vermeiden. Klare Definition der Anforderungen für die für die Beteiligen (Anforderer, Planer und Implementierer und Betreiber): Ein zentrales Ziel ist es, die Anforderungen an ein Produkt, Prozess oder System so präzise und verständlich wie möglich zu formulieren. Dadurch wird sichergestellt, dass alle Projektbeteiligten ein einheitliches Verständnis darüber haben, was entwickelt werden soll. 
 eine Anforderung vom Start bis zum Ende zu begleiten und die Zieleinhaltung transparent zu validieren. Anforderungen mit Stakeholdern zu erfassen, dokumentieren und abstimmen um diese effizient abzuarbeiten. Messbar durch Einführung von Stakeholder Analysen, Stakeholder Register, sowie die Nutzung von Labels um Stakeholder zu deklarieren
 2. Vollständigkeit - Missverständnisse über Umfang / Menge vermeiden. 
 
@@ -15,8 +15,6 @@ eine Anforderung vom Start bis zum Ende zu begleiten und die Zieleinhaltung tran
 > Messbar durch neu eingeführte Vorlagen von Tickets und Dokumentationen.
 > **ein einheitliches Verständnis von Begriffen und Prozessen zu schaffen**. Messbar durch die Einführung eines Glossars mit  Rollenbezeichnung und Begriffsdefinitionen und der Nutzung von Modellen
 
-5. **Missverständniss vermeinden. Anforderungen mit Stakeholdern zu erfassen, dokumentieren und abstimmen um diese effizient abzuarbeiten**
-Messbar durch Einführung von Stakeholder Analysen, Stakeholder Register, sowie die Nutzung von Labels um Stakeholder zu deklarieren
 
 6. **Besseres Ressourcenmanagement**
 
