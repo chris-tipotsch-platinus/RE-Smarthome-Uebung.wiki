@@ -2,5 +2,5 @@
 
 Inhalte
 
-1.[[Fachglosse]]
+1.[[Fachglossar]]
  
