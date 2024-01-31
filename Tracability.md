@@ -1,1 +1,0 @@
-Tracability = Verfolgbarkeit 
