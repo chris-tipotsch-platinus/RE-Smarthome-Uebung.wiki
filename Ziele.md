@@ -30,7 +30,7 @@ Grundlage für "saubere" Dokumentation schaffen.
 
 Die Spezifikation der Kennzahlen erfolgt in Form von [Kennzahlen-Steckbriefen](https://fachglossar.platinus.at/docs/Glossar/K-Glossar/Kennzahlen-Steckbrief/). 
 
-KPIs zu 
+1. Erfüllungsgrad bei Kriterien zur Anforderungsdoku-Qualität in %. 
 
 ## Quick Links:
 
