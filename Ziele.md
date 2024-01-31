@@ -30,7 +30,9 @@ Grundlage für "saubere" Dokumentation schaffen.
 
 Die Spezifikation der Kennzahlen erfolgt in Form von [Kennzahlen-Steckbriefen](https://fachglossar.platinus.at/docs/Glossar/K-Glossar/Kennzahlen-Steckbrief/). 
 
-1. Erfüllungsgrad bei Kriterien zur Anforderungsdoku-Qualität in %. 
+1. Erfüllungsgrad bei Kriterien zur Anforderungsdoku-Qualität in %.
+[WP Messbare Qualität in Anforderungsdokumenten DE 2007.pdf](https://github.com/chris-tipotsch-platinus/RE-Smarthome-Uebung/files/14111270/WP.Messbare.Qualitat.in.Anforderungsdokumenten.DE.2007.pdf)
+
 
 ## Quick Links:
 
