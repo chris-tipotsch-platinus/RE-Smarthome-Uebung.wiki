@@ -1,1 +1,1 @@
-Sammlung aller Anforderungen inklusiver Zielsetzung und Abnahmekriterien. 
+Sammlung aller Anforderungen inklusiver Zielsetzung und Abnahmekriterien. [Lastenheft](https://de.wikipedia.org/wiki/Lastenheft)
