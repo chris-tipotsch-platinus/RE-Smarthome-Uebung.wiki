@@ -11,9 +11,9 @@ eine Anforderung vom Start bis zum Ende zu begleiten und die Zieleinhaltung tran
 
 ## 2. eine hohe Transparenz über Praktiken zu schaffen um Missverständnisse über Methodik sicherzustellen.
 
-> eine einheitliche Arbeitsweise / Prozesse / Tools / Rollen / innerhalb der Teams zu schaffen.**
-> Messbar durch neu eingeführte Vorlagen von Tickets und Dokumentationen.
-> **ein einheitliches Verständnis von Begriffen und Prozessen zu schaffen**. Messbar durch die Einführung eines Glossars mit  Rollenbezeichnung und Begriffsdefinitionen und der Nutzung von Modellen
+1. eine einheitliche Arbeitsweise / Prozesse / Tools / Rollen / innerhalb der Teams zu schaffen.
+1. Vorgaben für Vorlagen von Tickets und Dokumentationen von Anforderungen. 
+1. ein einheitliches Verständnis von Begriffen und Prozessen zu schaffen. Messbar durch die Einführung eines Glossars mit Rollenbezeichnung und Begriffsdefinitionen und der Nutzung von Modellen
 
 
 6. **Besseres Ressourcenmanagement**
