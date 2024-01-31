@@ -9,7 +9,7 @@ eine Anforderung vom Start bis zum Ende zu begleiten und die Zieleinhaltung tran
 2. Vollständigkeit - Missverständnisse über Umfang / Menge vermeiden. 
 
 
-## 2. eine hohe Transparenz über Pratiken zu schaffen um Missverständnisse über Methodik sicherzustellen.
+## 2. eine hohe Transparenz über Praktiken zu schaffen um Missverständnisse über Methodik sicherzustellen.
 
 > eine einheitliche Arbeitsweise / Prozesse / Tools / Rollen / innerhalb der Teams zu schaffen.**
 > Messbar durch neu eingeführte Vorlagen von Tickets und Dokumentationen.
@@ -28,6 +28,8 @@ Messbar durch Einführung von Stakeholder Analysen, Stakeholder Register, sowie 
 ## KPIs - Kennzahlen zu Anforderungsmanagement 
 
 Die Spezifikation der Kennzahlen erfolgt in Form von [Kennzahlen-Steckbriefen](https://fachglossar.platinus.at/docs/Glossar/K-Glossar/Kennzahlen-Steckbrief/). 
+
+KPIs zu 
 
 ## Quick Links:
 
