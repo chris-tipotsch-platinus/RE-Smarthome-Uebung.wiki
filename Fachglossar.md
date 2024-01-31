@@ -11,7 +11,7 @@ Dieses Bereich dient dazu, um die wesentlichen Fachbegriffe zur Fachdisziplin An
 
 ## Inhalte
 
-1. Was sind [[Anforderungen]]?
+1. Was sind [[Anforderungen]] - Requirements?
 1. Was ist [[Anforderungsmanagement]]?
 1. Welche [[Typen von Anforderungen]] gibt es?
 1. Was ist ein [[Glossar]]?
