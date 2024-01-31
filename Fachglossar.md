@@ -15,3 +15,4 @@ Inhalte
 1. Was ist ein [[Anforderer]]?
 1. Was ist [[IREB]]?
 1. Welche [[Grundsätze]] gibt es im Anforderungsmanagement?
+1. Was ist eine Anforderungs-[[Analyse]]?
