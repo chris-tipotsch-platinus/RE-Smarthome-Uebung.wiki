@@ -9,3 +9,4 @@ Inhalte
 * Was ist ein [[Stakeholder]]?
 * Was bedeutet [[Tracability]]?
 * Was ist ein [[Lastenheft]]?
+* Was ist der Inhalt des [[Pflichtenhefts]]
