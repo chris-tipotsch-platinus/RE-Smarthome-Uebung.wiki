@@ -1,0 +1,1 @@
+Externe oder interne Personen, die durch eine Anforderung eine Verbesserung, Veränderung oder Erneuerung anstoßen möchten.
