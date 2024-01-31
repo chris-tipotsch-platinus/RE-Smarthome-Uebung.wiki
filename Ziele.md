@@ -9,7 +9,7 @@ eine Anforderung vom Start bis zum Ende zu begleiten und die Zieleinhaltung tran
 2. Vollständigkeit - Missverständnisse über Umfang / Menge vermeiden. 
 
 
-## eine hohe Transparenz über Pratiken zu schaffen um Missverständnisse über Methodik sicherzustellen.
+## 2. eine hohe Transparenz über Pratiken zu schaffen um Missverständnisse über Methodik sicherzustellen.
 
 > eine einheitliche Arbeitsweise / Prozesse / Tools / Rollen / innerhalb der Teams zu schaffen.**
 > Messbar durch neu eingeführte Vorlagen von Tickets und Dokumentationen.
