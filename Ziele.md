@@ -4,6 +4,9 @@ Das Anforderungsmanagement ist ein Prozess im Bereich des Projektmanagement, des
 
 
 
+## KPIs - Kennzahlen zu Anforderungsmanagement 
+
+
 ## Quick Links:
 
 * Siehe Link = X:\Public\Requirement
