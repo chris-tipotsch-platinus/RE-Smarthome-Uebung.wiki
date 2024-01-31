@@ -1,6 +1,15 @@
-Inhalte des Fachglossars für Anforderungsmanagement 
+## Zweck 
+Dieses Bereich dient dazu, um die wesentlichen Fachbegriffe zur Fachdisziplin Anforderungsmanagement zu erklären. 
 
-Inhalte
+## Zielgruppe
+* Projektmitarbeiter
+* Mitglieder bei Prozess AM
+
+
+![image](https://github.com/chris-tipotsch-platinus/RE-Smarthome-Uebung/assets/78310643/1a8db53f-fa81-40be-a9c4-7861d5fa98d4)
+
+
+## Inhalte
 
 1. Was sind [[Anforderungen]]?
 1. Was ist [[Anforderungsmanagement]]?
