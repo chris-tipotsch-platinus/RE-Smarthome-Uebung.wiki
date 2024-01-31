@@ -1,0 +1,1 @@
+Managementsysteme-Kontext beschreibt das Umfeld wie etwa die Stakeholder, Best Practices.
