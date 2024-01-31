@@ -16,9 +16,9 @@ Messbar durch die Einführung eines Glossars mit  Rollenbezeichnung und Begriffs
 5. **Anforderungen mit Stakeholdern zu erfassen und diese effizient abzuarbeiten**
 Messbar durch Einführung von Stakeholder Analysen, Stakeholder Register, sowie die Nutzung von Labels um Stakeholder zu deklarieren
 
-6. **Besseres Ressourcenmanagement
+6. **Besseres Ressourcenmanagement**
 
-7. ** Saubere Dokumentation (Qualität)  
+7. **Saubere Dokumentation (Qualität)**  
 
 
 
