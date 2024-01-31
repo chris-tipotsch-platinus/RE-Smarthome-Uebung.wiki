@@ -16,8 +16,3 @@ Inhalte
 1. Was ist [[IREB]]?
 1. Welche [[Grundsätze]] gibt es im Anforderungsmanagement?
 1. Was ist eine Anforderungs-[[Analyse]]?
-Was ist eine [[User-Story]]?
-Was ist ein [[Use-Case]]?
-Welche [[Interessensvertretungen]] gibt es ?
-Was ist ein [[UML Klassendiagramm]]?
-Was bedeutet [[BMPN]]?
