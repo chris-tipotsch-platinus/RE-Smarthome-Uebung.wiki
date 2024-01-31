@@ -10,19 +10,20 @@ eine Anforderung vom Start bis zum Ende zu begleiten und die Zieleinhaltung tran
 3. **Richtigkeit** - Gemeinsames Verständnis über Inhalte und Detaillierungsgrade.
 4. **Konsistenz** - geleiche Form, Ingalte bei Anforderung für eine effiziente Verwaltung. 
 
+## 2. eine gute Nachvollziehbarkeit über den Anfoderungslebenszyklus sicherzustellen.
+Es ist wichtig, dass die Entwicklungsschritte nachvollziehbar sind. Das Anforderungsmanagement sorgt dafür, dass jede Entscheidung und Änderung in Bezug auf die Anforderungen dokumentiert wird, was die Rückverfolgbarkeit ermöglicht.
 
-## 2. eine hohe Transparenz über Praktiken zu schaffen um Missverständnisse über Methodik sicherzustellen.
+
+## 3. die Kommunikation unter den Beteiligen zu verbessern.
+Das Anforderungsmanagement fördert die Kommunikation zwischen den verschiedenen Stakeholdern, einschließlich Kunden, Entwicklern und Testern. Eine klare Kommunikation ist entscheidend für den Projekterfolg.
+Grundlage für "saubere" Dokumentation schaffen. 
+
+## 4. eine hohe Transparenz über Praktiken zu schaffen um Missverständnisse über Methodik sicherzustellen.
 
 1. eine einheitliche Arbeitsweise / Prozesse / Tools / Rollen / innerhalb der Teams zu schaffen.
 1. Vorgaben für Vorlagen von Tickets und Dokumentationen von Anforderungen. 
-1. ein einheitliches Verständnis von Begriffen und Prozessen zu schaffen. Messbar durch die Einführung eines Glossars mit Rollenbezeichnung und Begriffsdefinitionen und der Nutzung von Modellen
-
-
-6. **Besseres Ressourcenmanagement**
-
-7. **Saubere Dokumentation (Qualität)**  
-
-
+1. ein einheitliches Verständnis von Begriffen und Prozessen zu schaffen. Messbar durch die Einführung eines Glossars mit Rollenbezeichnung und Begriffsdefinitionen und der Nutzung von Modellen.
+1. eine besseres Transparenz über Ressourcenmanagement sicherstellen. 
 
 
 ## KPIs - Kennzahlen zu Anforderungsmanagement 
